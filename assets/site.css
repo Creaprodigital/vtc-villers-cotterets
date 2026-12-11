@@ -399,3 +399,13 @@ mark.todo { background: #fff1c2; color: #6b4b00; border-radius: 4px; padding: 1p
 .wa-float svg { width: 32px; height: 32px; fill: currentColor; }
 @media (max-width: 600px) { .wa-float { right: 16px; bottom: 16px; width: 54px; height: 54px; } .wa-float svg { width: 28px; height: 28px; } }
 @media print { .wa-float { display: none; } }
+
+/* Crédits du footer */
+.footer-credits { margin-top: 18px; text-align: center; font-size: .8rem; color: var(--muted); }
+.footer-credits p { margin: 0; }
+.footer-credits a { color: inherit; font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; transition: color .2s ease, border-color .2s ease; }
+.footer-credits a:hover { color: var(--purple); border-bottom-color: currentColor; }
+.footer-credits a:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; border-radius: 2px; }
+.footer-credits .sep { margin: 0 8px; opacity: .6; }
+@media (max-width: 800px) { .footer-credits { padding-bottom: 64px; } }
+@media (max-width: 600px) { .footer-credits .sep { display: none; } .footer-credits span { display: block; } .footer-credits span + span { margin-top: 4px; } }
